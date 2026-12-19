@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL TASTE | Afghan Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header  class="header">
+        <div>
+              <h1>ROYAL <span>TASTE</span> </h1>
+              <p>Authentic Afghan Cuisine</p>
+        </div>
+        
+        <nav  class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#contact-form-section">Contact</a>
+            <a href="#location">Location</a>
+
+
+            <select  class="language-select"  id="language-select">
+                <option  value="en">English</option>
+                <option value="fa">فارسی</option>
+            </select>
+            <button  class="theme-toggle"  id="theme-toggle">
+                Dark Mode
+            </button>
+
+            <button id="cart-toggle">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+
+       
+
+        </nav>
+        <a href="#menu"  class="order-btn">Order Now</a>
+
+       
+    </header>
+    
+    <section  class="hero"  id="home">
+        <div  class="hero-content">
+            <p  class="welcome"  id="hero-welcome">WELCOME TO ROYAL TASTE</p>
+            <h1  id="hero-title">
+                Experience The 
+                <span>Authentic Taste</span>
+                Of Afghanistan
+            </h1>
+            <p  class="hero-description"  id="hero-description">
+                Discover the rich flavors of Afghan cuisine.
+                Fresh ingredients,traditional recipes,
+                and unforgettable moment.
+            </p>
+            <div  class="hero-buttons">
+                <a href="#menu"  class="main-btn"  id="explore-btn">Explore Menu</a>
+                
+                <a href="#about"  class="second-btn"  id="discover-btn">Discover More</a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section  class="about" id="about">
+        <div  class="about-image">
+            <img src="images/kabuliiiiiiiiii.jpg" alt="Afghan Food">
+
+        </div>
+        <div  class="about-content">
+            <p  class="about-subtitle"  id="about-subtitle">OUR STORY</p>
+
+            <h2  id="about-title">
+                Discover The 
+                <span>Royal Taste</span>
+                of Afghanistan
+            </h2>
+            <p  id="about-text1">
+                At Royal Taste,we celebrate the rich
+                traditions of Afghan cuisine.
+                Every dish is prepared with love,
+                fresh ingredients and authentic recipes.
+            </p>
+            <p  id="about-text2">
+                From delicious Qabuli Pulao to 
+                traditional Afghan kababs,Asak and Manto,every bite tells
+                a story
+            </p>
+            <a href="#menu" class="about btn"  id="about-btn">Discover More</a>
+        </div>
+
+    </section>
+
+    <section class="menu" id="menu">
+
+    <div class="menu-heading">
+        <p  id="menu-subtitle">OUR SPECIAL MENU</p>
+        <h2  id="menu-title">Discover Our <span>Delicious Food</span></h2>
+        <p  id="menu-description">Traditional Afghan flavors made with love.</p>
+    </div>
+    <!-- FOOD SEARCH-->
+
+<div class="food-search">
+    <input
+        type="text"
+        id="food-search"
+        placeholder="Search for your favorite food..."
+    >
+    <button  type="button">Search</button>
+    <button  type="button"  id="clear-search">
+        clear
+    </button>
+</div>
+<p  id="no-food-found">
+    Sorry! No food found.
+</p>
+    <div  class="menu-container">
+        <div  class="food-card"  data-food="Qabuli Pulao">
+            <img src="images/qabule.jpg" alt="Qabuli Pulao">
+            <div  class="food-info">
+                <h3  id="food-name-1">Qabuli Pulao</h3>
+                <p  id="food-description-1">Traditional Afghan rice with tender meat,carrots and raisins.</p>
+                <span>$12</span>
+                <button  type="button"  class="food-order-btn">
+                    Order Now
+                </button>
+                <a href="#food-details"  class="details-btn">
+                    View Details
+                </a>
+
+            </div>
+            </div>
+
+<div  class="food-card"  data-food="Afghan Mantu">
+    <img src="images/mantu.jpg" alt="Afghan Mantu">
+    <div  class="food-info">
+        <h3  id="food-name-2">Afghan Mantu</h3>
+        <p  id="food-description-2">Delicious Afghan dumlings served with yogurt and tomato sauce.</p>
+        <span>$10</span>
+        <button  type="button"  class="food-order-btn">
+            Order Now
+        </button>
+         <a href="#food-details"  class="details-btn">
+                    View Details
+                </a>
+
+    </div>
+</div>
+
+<div   class="food-card"  data-food="Afghan Kabab">
+    <img src="images/kabab.jpg" alt="Afghan Kabab">
+    <div  class="food-info">
+        <h3  id="food-name-3">Afghan Kabab</h3>
+        <p  id="food-description-3">Traditional Afghan grilled kebab with fresh herbs and spices.</p>
+        <span>$14</span>
+       <button  type="button"  class="food-order-btn">
+        Order Now
+       </button>
+         <a href="#food-details"  class="details-btn">
+                    View Details
+                </a>
+    </div>
+
+</div>
+
+<div class="food-card"  data-food="Afghan Bolani">
+    <img src="images/Bolanii.jpg" alt="Afghan Bolani">
+
+    <div class="food-info">
+        <h3  id="food-name-4">Afghan Bolani</h3>
+        <p  id="food-description-4">Traditional Afghan stuffed flatbread with delicious fresh filling.</p>
+        <span>$8</span>
+        <button  type="button"  class="food-order-btn">
+            Order Now
+        </button>
+         <a href="#food-details"  class="details-btn">
+                    View Details
+                </a>
+    </div>
+</div>
+</div>
+</section>
+
+ <section class="reservation" id="reservation">
+
+    <div class="reservation-heading">
+        <p  id="reservation-subtitle">BOOK YOUR TABLE</p>
+        <h2  id="reservation-title">Make A <span>Reservation</span></h2>
+        <p  id="reservation-description">Reserve your table and enjoy authentic Afghan food.</p>
+    </div>
+
+    <form class="reservation-form">
+
+        <input type="text" placeholder="نام شما"  id="reservation-name">
+
+        <input type="email" placeholder="ایمیل شما"  id="reservation-email">
+
+        <input type="date"  id="reservation-date">
+
+        <input type="time"  id="reservation-time">
+
+        <input type="number" placeholder="تعداد مهمان ها"  id="reservation-guests">
+
+        <button type="submit"  id="reservation-button">Book A Table</button>
+
+    </form>
+
+</section>
+
+<section class="reviews" id="reviews">
+
+    <div class="reviews-heading">
+        <p id="reviews-subtitle" >TESTIMONIALS</p>
+        <h2  id="reviews-title">What Our <span>Customers Say</span></h2>
+        <p  id="reviews-description">Our customers are part of our royal family.</p>
+    </div>
+
+    <div class="reviews-container">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Amazing Afghan food! The Kabuli Pulao was delicious."</p>
+            <h3>Ahmad Khan</h3>
+            <span>Happy Customer</span>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Wonderful atmosphere and authentic Afghan flavors."</p>
+            <h3>Sarah Ali</h3>
+            <span>Happy Customer</span>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The Mantu was fresh and absolutely delicious."</p>
+            <h3>Omar Ahmad</h3>
+            <span>Happy Customer</span>
+        </div>
+
+    </div>
+
+</section>
+<!-- OUR LOCATION -->
+<section class="location-section" id="location">
+
+    <h2>Our Location</h2>
+
+    <p>Visit ROYAL TASTE in Dasht-e-Barchi, Kabul, Afghanistan.</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Dasht-e-Barchi,Kabul,Afghanistan&output=embed"
+        width="100%"
+        height="350"
+        style="border:0; border-radius:15px;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2  id="footer-logo">ROYAL <span>TASTE</span></h2>
+            <p  id="footer-subtitle">Authentic Afghan Cuisine</p>
+            <p  id="footer-description">Experience the rich flavors and traditions of Afghanistan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3  id="quick-links-title">Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#contact">Contact</a>
+
+            <div  class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="footer-contact"  id="contact">
+            <h3  id="footer-contact-title">Contact Us</h3>
+            <p  id="footer-phone">Phone: +93 700 000 000</p>
+            <p  id="footer-email">Email: info@royaltaste.com</p>
+            <p  id="footer-location">Location: Kabul, Afghanistan</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 ROYAL TASTE. All Rights Reserved.</p>
+    </div>
+
+    <section class="contact" id="contact-form-section">
+    <div class="contact-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact <span>Us</span></h2>
+        <p>We would love to hear from you.</p>
+    </div>
+
+    <form class="contact-form"  id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+        <p  id="contact-message"></p>
+    </form>
+</section>
+
+</footer>
+
+</div>
+
+   <div class="food-modal" id="food-modal">
+    <div class="food-modal-content">
+
+        <button id="close-modal">×</button>
+
+        <h2 id="modal-food-name">Food Name</h2>
+
+        <h3  id="modal-serving-title">Choose Your Serving</h3>
+
+        <div id="modal-prices"></div>
+
+    </div>
+</div>
+
+<!-- Order Modal -->
+<div class="order-modal" id="order-modal">
+    <div class="order-modal-content">
+
+        <button id="close-order-modal">×</button>
+
+        <h2>Place Your Order</h2>
+
+        <h3 id="order-food-name">Food Name</h3>
+
+        <label for="order-serving">Choose Serving:</label>
+        <select id="order-serving">
+            <option value="One Person">One Person</option>
+            <option value="Two Persons">Two Persons</option>
+            <option value="Four Persons">Four Persons</option>
+        </select>
+
+        <label for="order-drink">Drink:</label>
+        <select id="order-drink">
+            <option value="no">Without Drink</option>
+            <option value="yes">With Drink</option>
+        </select>
+
+        <p>Price: $<span id="order-price">0</span></p>
+
+        <button id="add-to-cart">Add to Cart</button>
+
+    </div>
+</div>
+
+<div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+
+        <button id="close-cart">×</button>/
+
+        <h2  id="cart-title">My Shopping Cart</h2>
+
+        <div id="cart-items">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <h3>Total: $<span id="cart-total">0</span></h3>
+
+        <hr>
+
+        <h3  id="customer-info-title">Customer Information</h3>
+
+        <form id="customer-form">
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Your Full Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="Phone Number"
+                required
+            >
+
+            <textarea
+                id="customer-address"
+                placeholder="Delivery Address"
+                required
+            ></textarea>
+
+            <button type="submit" id="checkout-btn">
+                Confirm Order
+            </button>
+
+            <button  type="button"  id="whatsapp-order">
+                Order via WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+
+<button id="back-to-top" class="back-to-top">
+    ↑
+</button>
+
+
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
